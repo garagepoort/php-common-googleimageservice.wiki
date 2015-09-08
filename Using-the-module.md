@@ -30,4 +30,4 @@
     php artisan config:publish bendani/php-common/google-image-service
 
     |--laravel 5
-    php artisan vendor:publish --provider="Tymon\JWTAuth\Providers\JWTAuthServiceProvider"
+    php artisan vendor:publish --provider="Bendani\PhpCommon\GoogleImageService\Providers\GoogleImageServiceProvider"
