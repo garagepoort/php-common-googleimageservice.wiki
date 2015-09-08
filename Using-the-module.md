@@ -26,5 +26,8 @@
 	'googleImageKey' => 'AIzaSyBPkSNgxg9ZjRgYnS0Fj6fZ9xw-Xn5l_pw',
 
 ### run command
-    
+    |--laravel 4
     php artisan config:publish bendani/php-common/google-image-service
+
+    |--laravel 5
+    php artisan vendor:publish --provider="Tymon\JWTAuth\Providers\JWTAuthServiceProvider"
