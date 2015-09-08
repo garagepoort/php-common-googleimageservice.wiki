@@ -25,7 +25,7 @@
     	'googleImageCx' => '003701006117915782863%3Agrbhoeigwrg',
 	'googleImageKey' => 'AIzaSyBPkSNgxg9ZjRgYnS0Fj6fZ9xw-Xn5l_pw',
 
-### run command
+### run command to generate the config files
     |--laravel 4
     php artisan config:publish bendani/php-common/google-image-service
 
