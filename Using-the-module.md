@@ -20,14 +20,14 @@
         'Bendani\PhpCommon\GoogleImageService\Providers\GoogleImageServiceProvider'
     ),
 
-### Add googleImageCx and googleImageKey to your properties file
-
-    	'googleImageCx' => '003701006117915782863%3Agrbhoeigwrg',
-	'googleImageKey' => 'AIzaSyBPkSNgxg9ZjRgYnS0Fj6fZ9xw-Xn5l_pw',
-
 ### run command to generate the config files
     |--laravel 4
     php artisan config:publish bendani/php-common/google-image-service
 
     |--laravel 5
     php artisan vendor:publish --provider="Bendani\PhpCommon\GoogleImageService\Providers\GoogleImageServiceProvider"
+
+### Overwrite googleImageCx and googleImageKey in the generated config file
+
+    	'googleImageCx' => '003701006117915782863%3Agrbhoeigwrg',
+	'googleImageKey' => 'AIzaSyBPkSNgxg9ZjRgYnS0Fj6fZ9xw-Xn5l_pw',
