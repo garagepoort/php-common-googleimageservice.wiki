@@ -1,5 +1,7 @@
 # Using the library
 
+## Installation
+
 ### Add dependency in your composer.json.
 
     "require": {
@@ -31,3 +33,7 @@
 
     	'googleImageCx' => '003701006117915782863%3Agrbhoeigwrg',
 	'googleImageKey' => 'AIzaSyBPkSNgxg9ZjRgYnS0Fj6fZ9xw-Xn5l_pw',
+
+## Include in your page
+
+    @include('GIS::googleImageSearch', array('imageUrlInput' => $imageUrlInput,'contentDivId' => $contentDivId))
